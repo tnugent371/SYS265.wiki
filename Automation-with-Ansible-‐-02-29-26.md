@@ -29,3 +29,6 @@ Add "ansible_shell_type=powershell" to windows inventory file settings.
 
 
 
+
+Ref: https://github.com/tnugent371/SYS265/tree/main/ansible
+
